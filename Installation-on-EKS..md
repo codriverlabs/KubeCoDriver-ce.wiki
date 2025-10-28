@@ -4,6 +4,10 @@ and using PowerToolConfig and PowerTool
 
 https://github.com/codriverlabs/toe-run-ce/blob/main/DEPLOYMENT-EKS.md
 
+Please make sure to use latest release as the time of writing:
+
+https://github.com/codriverlabs/toe-run-ce/releases/tag/v1.1.7-beta
+
 
 [codriverlabs-toe-run--installation-part1.webm](https://github.com/user-attachments/assets/dc98e7f5-8785-4f23-9da5-d29ec9fb86b8)
 
