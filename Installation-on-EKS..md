@@ -5,12 +5,13 @@ and using PowerToolConfig and PowerTool
 https://github.com/codriverlabs/toe-run-ce/blob/main/DEPLOYMENT-EKS.md
 
 
-[codriverlabs-toe-run--installation-part1.webm](https://github.com/user-attachments/assets/c4f69dcc-7e56-49ea-83ea-8145f7a32efc)
+[codriverlabs-toe-run--installation-part1.webm](https://github.com/user-attachments/assets/dc98e7f5-8785-4f23-9da5-d29ec9fb86b8)
 
-[codriverlabs-toe-run--installation-part2.webm](https://github.com/user-attachments/assets/04d74718-0330-461f-9537-555de66a13bf)
+[codriverlabs-toe-run--installation-part2.webm](https://github.com/user-attachments/assets/d15bf8b5-fe6e-4661-808e-534c8ed6eb7f)
 
-[codriverlabs-toe-run--installation-part3.webm](https://github.com/user-attachments/assets/43eaed7e-e1d5-4171-b5ac-de137b4e5665)
+[codriverlabs-toe-run--installation-part3.webm](https://github.com/user-attachments/assets/a82286ed-36e9-48ce-8430-f609de85b27a)
 
-[codriverlabs-toe-run--installation-part4.webm](https://github.com/user-attachments/assets/2b13a14e-678a-46c2-90d7-7c02c3d0266e)
+[codriverlabs-toe-run--installation-part4.webm](https://github.com/user-attachments/assets/04a40bc0-85cf-4db5-b8a4-d579b2f6043e)
 
-[codriverlabs-toe-run--installation-part5.webm](https://github.com/user-attachments/assets/cca988b6-9bc4-46fd-b742-40fc63d127fd)
+[codriverlabs-toe-run--installation-part5.webm](https://github.com/user-attachments/assets/4c76b59b-25a0-4e64-bcf0-6ed6f6221015)
+
